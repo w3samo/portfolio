@@ -1,0 +1,157 @@
+
+(function(){
+  var lang = 'en';
+  var arBtn = document.getElementById('langAr');
+  var enBtn = document.getElementById('langEn');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2800);
+  }
+
+  function setLang(next){
+    lang = next;
+    var isAr = lang === 'ar';
+    document.documentElement.lang = isAr ? 'ar' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    document.title = isAr
+      ? 'وسام عوكل — مطوّر Laravel وFlutter'
+      : 'Wesam Oukal — Laravel & Flutter Developer';
+    arBtn.setAttribute('aria-pressed', String(isAr));
+    enBtn.setAttribute('aria-pressed', String(!isAr));
+    var nodes = document.querySelectorAll('[data-ar]');
+    for (var i = 0; i < nodes.length; i++){
+      var val = nodes[i].getAttribute(isAr ? 'data-ar' : 'data-en');
+      if (val !== null) nodes[i].innerHTML = val;
+    }
+    var fields = document.querySelectorAll('[data-ar-ph]');
+    for (var j = 0; j < fields.length; j++){
+      var ph = fields[j].getAttribute(isAr ? 'data-ar-ph' : 'data-en-ph');
+      if (ph !== null) fields[j].setAttribute('placeholder', ph);
+    }
+  }
+  arBtn.addEventListener('click', function(){ setLang('ar'); });
+  enBtn.addEventListener('click', function(){ setLang('en'); });
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if (e.target.closest('a')){
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Header shadow on scroll */
+  var header = document.getElementById('siteHeader');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Project filters */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('[data-cat]');
+  var conceptIntro = document.getElementById('conceptIntro');
+  var nextCard = document.getElementById('nextCard');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b === btn)); });
+      var anyConcept = false;
+      cards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(' ');
+        var show = f === 'all' || cats.indexOf(f) !== -1;
+        card.hidden = !show;
+        if (show && cats.indexOf('concept') !== -1) anyConcept = true;
+        if (show) card.classList.add('in');
+      });
+      conceptIntro.style.display = anyConcept ? '' : 'none';
+      nextCard.hidden = f !== 'all';
+      if (f === 'all') nextCard.classList.add('in');
+    });
+  });
+
+  /* Copy email */
+  document.getElementById('copyEmail').addEventListener('click', function(){
+    var text = 'obwesam02@gmail.com';
+    function done(){ showToast(lang === 'ar' ? 'تم نسخ البريد الإلكتروني' : 'Email copied to clipboard'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast(text); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  /* Contact form -> mailto */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var email = document.getElementById('fEmail').value.trim();
+    var msg = document.getElementById('fMsg').value.trim();
+    if (!name || !email || !msg || email.indexOf('@') === -1){
+      showToast(lang === 'ar'
+        ? 'يرجى تعبئة الاسم والبريد والرسالة'
+        : 'Please fill in your name, email and message');
+      return;
+    }
+    var subject = (lang === 'ar' ? 'مشروع جديد من ' : 'New project inquiry from ') + name;
+    var body = msg + '\n\n—\n' + name + '\n' + email;
+    var a = document.createElement('a');
+    a.href = 'mailto:obwesam02@gmail.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(body);
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    showToast(lang === 'ar' ? 'يُفتح تطبيق البريد لديك…' : 'Opening your email app…');
+  });
+
+  /* Scroll reveal */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Active nav link */
+  var navLinks = document.querySelectorAll('nav.links a');
+  if ('IntersectionObserver' in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-38% 0px -55% 0px' });
+    ['work','services','process','skills','about','contact'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  }
+
+  document.getElementById('year').textContent = String(new Date().getFullYear());
+  setLang('en');
+})();
