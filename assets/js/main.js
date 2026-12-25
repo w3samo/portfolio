@@ -1,4 +1,3 @@
-
 (function(){
   var lang = 'en';
   var arBtn = document.getElementById('langAr');
@@ -32,6 +31,11 @@
     for (var j = 0; j < fields.length; j++){
       var ph = fields[j].getAttribute(isAr ? 'data-ar-ph' : 'data-en-ph');
       if (ph !== null) fields[j].setAttribute('placeholder', ph);
+    }
+    var imgs = document.querySelectorAll('[data-ar-alt]');
+    for (var k = 0; k < imgs.length; k++){
+      var alt = imgs[k].getAttribute(isAr ? 'data-ar-alt' : 'data-en-alt');
+      if (alt !== null) imgs[k].setAttribute('alt', alt);
     }
   }
   arBtn.addEventListener('click', function(){ setLang('ar'); });
