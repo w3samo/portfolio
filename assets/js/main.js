@@ -19,7 +19,7 @@
     document.documentElement.dir = isAr ? 'rtl' : 'ltr';
     document.title = isAr
       ? 'وسام عوكل — مطوّر Full-Stack · أنظمة بيانات'
-      : 'Wesam Oukal — Full-Stack Developer · Data Systems';
+      : 'Wesam Oukal (وسام عوكل) — Full-Stack Developer · Data Systems';
     arBtn.setAttribute('aria-pressed', String(isAr));
     enBtn.setAttribute('aria-pressed', String(!isAr));
     var nodes = document.querySelectorAll('[data-ar]');
