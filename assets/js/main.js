@@ -18,8 +18,8 @@
     document.documentElement.lang = isAr ? 'ar' : 'en';
     document.documentElement.dir = isAr ? 'rtl' : 'ltr';
     document.title = isAr
-      ? 'وسام عوكل — مطوّر Laravel وFlutter'
-      : 'Wesam Oukal — Laravel & Flutter Developer';
+      ? 'وسام عوكل — مطوّر Full-Stack · أنظمة بيانات'
+      : 'Wesam Oukal — Full-Stack Developer · Data Systems';
     arBtn.setAttribute('aria-pressed', String(isAr));
     enBtn.setAttribute('aria-pressed', String(!isAr));
     var nodes = document.querySelectorAll('[data-ar]');
@@ -38,8 +38,18 @@
       if (alt !== null) imgs[k].setAttribute('alt', alt);
     }
   }
-  arBtn.addEventListener('click', function(){ setLang('ar'); });
-  enBtn.addEventListener('click', function(){ setLang('en'); });
+  function chooseLang(next){
+    setLang(next);
+    try { localStorage.setItem('wesam-lang', next); } catch(e){}
+    var url = new URL(window.location.href);
+    url.searchParams.set('lang', next);
+    window.history.replaceState(null, '', url);
+  }
+  arBtn.addEventListener('click', function(){ chooseLang('ar'); });
+  enBtn.addEventListener('click', function(){ chooseLang('en'); });
+  var initialLang = new URLSearchParams(window.location.search).get('lang');
+  if (!initialLang) { try { initialLang = localStorage.getItem('wesam-lang'); } catch(e){} }
+  if (initialLang === 'ar') setLang('ar');
 
   /* Mobile menu */
   var menuBtn = document.getElementById('menuBtn');
@@ -47,6 +57,19 @@
   menuBtn.addEventListener('click', function(){
     var open = mobileMenu.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')){
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.focus();
+    }
+  });
+  document.addEventListener('click', function(e){
+    if (mobileMenu.classList.contains('open') && !mobileMenu.contains(e.target) && !menuBtn.contains(e.target)){
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
   });
   mobileMenu.addEventListener('click', function(e){
     if (e.target.closest('a')){

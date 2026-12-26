@@ -395,3 +395,13 @@ html[dir="rtl"] .toast.show{transform:translate(50%,0)}
 .expertise-card h3{margin:10px 0 8px;font-size:1.15rem}
 .expertise-card p{color:var(--ink-2)}
 @media(max-width:900px){.expertise-grid{grid-template-columns:1fr}}
+
+/* professional polish: responsive + touch targets */
+@media(max-width:1020px){.expertise-grid{grid-template-columns:1fr}}
+@media(max-width:680px){
+  h1 .hl{white-space:normal}
+  .shot-strip{grid-template-columns:1fr}
+  .menu-btn{width:46px;height:46px}
+  .lang-toggle button{min-height:44px;min-width:52px}
+  .case>div{grid-template-columns:1fr;gap:4px}
+}
