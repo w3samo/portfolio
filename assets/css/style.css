@@ -388,3 +388,10 @@ html[dir="rtl"] .toast.show{transform:translate(50%,0)}
 .shot-strip a{color:var(--ink-2);text-decoration:none;font-size:.78rem;text-align:center}
 .shot-strip img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-bottom:6px}
 .shot-strip a:hover img{border-color:var(--tone)}
+
+.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.expertise-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.exp-num{font-family:"JetBrains Mono",monospace;color:var(--accent);font-weight:700;font-size:.85rem}
+.expertise-card h3{margin:10px 0 8px;font-size:1.15rem}
+.expertise-card p{color:var(--ink-2)}
+@media(max-width:900px){.expertise-grid{grid-template-columns:1fr}}
