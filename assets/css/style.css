@@ -380,3 +380,11 @@ html[dir="rtl"] .toast.show{transform:translate(50%,0)}
   body{background:#fff;color:#111}
   .reveal{opacity:1;transform:none}
 }
+
+.real-shot{margin:0;background:#FEFCF7}
+.real-shot>img{display:block;width:100%;height:auto}
+.real-shot figcaption{padding:10px 14px 4px;font-size:.82rem;color:var(--ink-3);text-align:center}
+.shot-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px 14px 14px}
+.shot-strip a{color:var(--ink-2);text-decoration:none;font-size:.78rem;text-align:center}
+.shot-strip img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-bottom:6px}
+.shot-strip a:hover img{border-color:var(--tone)}
