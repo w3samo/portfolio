@@ -51,6 +51,21 @@
   if (!initialLang) { try { initialLang = localStorage.getItem('wesam-lang'); } catch(e){} }
   if (initialLang === 'ar') setLang('ar');
 
+  /* Dark mode */
+  var themeBtn=document.getElementById('themeBtn');
+  function syncTheme(){
+    var dark=document.documentElement.dataset.theme==='dark';
+    themeBtn.textContent=dark?'☀':'☾';
+    themeBtn.setAttribute('aria-pressed',String(dark));
+  }
+  themeBtn.addEventListener('click',function(){
+    var dark=document.documentElement.dataset.theme==='dark';
+    if(dark){delete document.documentElement.dataset.theme;}else{document.documentElement.dataset.theme='dark';}
+    try{localStorage.setItem('wesam-theme',dark?'light':'dark');}catch(e){}
+    syncTheme();
+  });
+  syncTheme();
+
   /* Mobile menu */
   var menuBtn = document.getElementById('menuBtn');
   var mobileMenu = document.getElementById('mobileMenu');
