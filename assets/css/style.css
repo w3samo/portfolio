@@ -464,3 +464,20 @@ html[data-theme="dark"] img{filter:brightness(.96)}
   .lang-toggle button{padding:6px 10px}
   .theme-btn{width:40px;height:40px}
 }
+
+/* mobile header fit */
+@media(max-width:680px){
+  .nav-in{gap:10px}
+  .nav-actions{gap:8px;margin-inline-start:auto}
+  .brand{gap:9px}
+  .brand-photo{width:40px;height:40px}
+  .brand .b-name{font-size:.95rem}
+  .theme-btn{width:40px;height:40px}
+  .lang-toggle{padding:2px}
+  .lang-toggle button{padding:6px 11px;min-height:38px;font-size:.82rem}
+  .menu-btn{width:42px;height:42px}
+}
+@media(max-width:380px){
+  .brand .b-name{font-size:.88rem}
+  .lang-toggle button{padding:6px 9px}
+}
