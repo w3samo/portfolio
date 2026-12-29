@@ -504,3 +504,17 @@ html[data-theme="dark"] img{filter:brightness(.96)}
 .back-link:hover{color:var(--ink)}
 [dir="rtl"] .back-link span[aria-hidden]{transform:scaleX(-1)}
 @media(max-width:680px){.project.compact{padding:22px}.detail-main{padding:28px 0 4px}}
+
+/* client reviews */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-card{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.review-card .stars{color:#B8860B;letter-spacing:3px;font-size:1rem}
+.review-card blockquote{margin:0;font-size:1.08rem;font-weight:600;color:var(--ink);line-height:1.8;flex:1}
+.review-card figcaption{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line-soft);padding-top:14px}
+.review-card figcaption b{color:var(--ink)}
+.review-project{color:var(--ink-2);font-size:.86rem;line-height:1.6}
+.review-meta{color:var(--ink-3);font-size:.8rem}
+.reviews-source{text-align:center;margin:26px 0 0}
+.reviews-source a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--tone,#475C38)}
+@media(max-width:900px){.reviews-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.reviews-grid{grid-template-columns:1fr}}
