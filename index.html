@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <script>try{var t=localStorage.getItem('wesam-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark';}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/style.css?v=20261228-3" />
+<link rel="stylesheet" href="assets/css/style.css?v=20261229-2" />
 </head>
 <body>
 
@@ -143,7 +143,7 @@
     </div>
 
     <!-- BridgeHub -->
-    <article class="project" data-cat="laravel flutter">
+    <article class="project compact" data-cat="laravel flutter">
       <figure class="p-visual real-shot phones">
         <div class="phone-row">
           <img src="assets/images/tender-provider.svg?v=20261229-1" alt="BridgeHub provider dashboard in the Flutter app with demo data" loading="lazy" width="520" height="1125">
@@ -159,55 +159,20 @@
         </div>
         <h3>BridgeHub</h3>
         <p class="p-tagline" data-en="A tender-management platform for web &amp; mobile" data-ar="منصة لإدارة المناقصات على الويب والموبايل">A tender-management platform for web &amp; mobile</p>
-        <p class="p-desc" data-en="BridgeHub connects project owners with service providers through one documented workflow: publish a tender, receive bids and documents, verify payment, then track the project to delivery — on the web and in a Flutter app, from a single Laravel backend." data-ar="تربط BridgeHub أصحاب المشاريع بمقدمي الخدمات عبر دورة عمل موثقة واحدة: نشر المناقصة، استقبال العروض والمستندات، التحقق من الدفع، ثم متابعة المشروع حتى التسليم — على الويب وفي تطبيق Flutter، من خادم Laravel واحد.">BridgeHub connects project owners with service providers through one documented workflow: publish a tender, receive bids and documents, verify payment, then track the project to delivery — on the web and in a Flutter app, from a single Laravel backend.</p>
-        <dl class="case">
-          <div><dt data-en="Problem" data-ar="المشكلة">Problem</dt><dd data-en="Owners and providers need one documented path from publishing a tender to delivery, instead of scattered messages, files and payment checks." data-ar="يحتاج أصحاب المشاريع ومقدمو الخدمات مسارًا موثقًا واحدًا من نشر المناقصة حتى التسليم، بدل رسائل وملفات وفحوص دفع متناثرة.">Owners and providers need one documented path from publishing a tender to delivery, instead of scattered messages, files and payment checks.</dd></div>
-          <div><dt data-en="What I built" data-ar="ما بنيته">What I built</dt><dd data-en="The full system alone: database, Laravel backend and APIs, web platform and Flutter app — tenders, bids, documents, payment verification and tracking." data-ar="النظام كاملًا وحدي: قاعدة البيانات وخادم Laravel وواجهاته ومنصة الويب وتطبيق Flutter — مناقصات وعروض ومستندات وتحقق من الدفع ومتابعة.">The full system alone: database, Laravel backend and APIs, web platform and Flutter app — tenders, bids, documents, payment verification and tracking.</dd></div>
-          <div><dt data-en="Value" data-ar="القيمة">Value</dt><dd data-en="Both sides follow the same clear workflow on web and mobile, with notifications and project progress visible after award." data-ar="يتبع الطرفان دورة العمل الواضحة نفسها على الويب والموبايل، مع إشعارات وتقدّم مشروع ظاهر بعد الإرساء.">Both sides follow the same clear workflow on web and mobile, with notifications and project progress visible after award.</dd></div>
-        </dl>
-        <ul class="p-points">
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Full tender lifecycle:</b> tender creation, bid submission, comparison and awarding." data-ar="<b>دورة مناقصة كاملة:</b> إنشاء المناقصة، تقديم العروض، المقارنة والإرساء."><b>Full tender lifecycle:</b> tender creation, bid submission, comparison and awarding.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Payment verification &amp; notifications</b> keep both sides informed at every step." data-ar="<b>التحقق من الدفع والإشعارات</b> تُبقي الطرفين على اطلاع في كل خطوة."><b>Payment verification &amp; notifications</b> keep both sides informed at every step.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Project tracking</b> after award, with files, PDFs and in-app charts." data-ar="<b>متابعة المشروع</b> بعد الإرساء، مع الملفات ومستندات PDF ورسوم داخل التطبيق."><b>Project tracking</b> after award, with files, PDFs and in-app charts.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Flutter app</b> with BLoC/Provider state management, Dio and GoRouter." data-ar="<b>تطبيق Flutter</b> بإدارة حالة BLoC وProvider وDio وGoRouter."><b>Flutter app</b> with BLoC/Provider state management, Dio and GoRouter.</span></li>
-        </ul>
-        <div class="tags"><span class="tag-accent">Laravel</span><span class="tag-accent">Flutter</span><span class="tag-accent">MySQL</span><span>REST API</span><span class="tag-accent">BLoC</span><span class="tag-accent">Dio</span></div>
+        <p class="p-desc" data-en="One documented workflow from publishing a tender to delivery: bids, documents, contracts, payment verification and tracking — web and Flutter app on a single Laravel backend." data-ar="دورة عمل موثقة واحدة من نشر المناقصة حتى التسليم: عروض ومستندات وعقود وتحقق من الدفع ومتابعة — ويب وتطبيق Flutter على خادم Laravel واحد.">One documented workflow from publishing a tender to delivery: bids, documents, contracts, payment verification and tracking — web and Flutter app on a single Laravel backend.</p>
+        <div class="tags"><span class="tag-accent">Laravel</span><span class="tag-accent">Flutter</span><span class="tag-accent">MySQL</span><span>REST API</span><span class="tag-accent">BLoC</span></div>
         <div class="p-links">
-          <a class="btn primary" href="https://bridgehub2026.com" target="_blank" rel="noopener"><span data-en="Visit Live Platform" data-ar="زيارة المنصة الحية">Visit Live Platform</span><span aria-hidden="true">↗</span></a>
-          <a class="btn ghost" href="https://github.com/w3samo/wesam_200.a" target="_blank" rel="noopener"><span data-en="Mobile App Code" data-ar="كود تطبيق الموبايل">Mobile App Code</span><span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="p-role">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg>
-          <span data-en="<b>My role:</b> sole developer — database design, Laravel APIs, web platform and Flutter app." data-ar="<b>دوري:</b> المطوّر الوحيد — تصميم قاعدة البيانات وواجهات Laravel ومنصة الويب وتطبيق Flutter."><b>My role:</b> sole developer — database design, Laravel APIs, web platform and Flutter app.</span>
-        </div>
-      </div>
-
-      <div class="lifecycle">
-        <h4 data-en="Tender lifecycle — real app screens" data-ar="دورة حياة المناقصة — شاشات حقيقية من التطبيق">Tender lifecycle — real app screens</h4>
-        <p class="lc-note" data-en="Open → Closed → Awarded → Completed · Bid: Pending → Accepted / Rejected · Payment: Pending → Completed. Screenshots use demo data." data-ar="مفتوحة ← مغلقة ← مُسندة ← مكتملة · العرض: قيد المراجعة ← مقبول/مرفوض · الدفع: معلّق ← مكتمل. اللقطات ببيانات تجريبية.">Open → Closed → Awarded → Completed · Bid: Pending → Accepted / Rejected · Payment: Pending → Completed. Screenshots use demo data.</p>
-        <div class="lc-grid">
-          <figure class="lc-step"><a href="assets/images/tender-create.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-create.svg?v=20261229-1" alt="1 · Create the tender — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="1 · Create the tender" data-ar="١ · إنشاء المناقصة">1 · Create the tender</b><span data-en="The company publishes title, scope, budget, location and closing date." data-ar="الشركة تنشر العنوان والنطاق والميزانية والمكان وتاريخ الإغلاق.">The company publishes title, scope, budget, location and closing date.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-available.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-available.svg?v=20261229-1" alt="2 · Discover — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="2 · Discover" data-ar="٢ · الاكتشاف">2 · Discover</b><span data-en="Providers browse open tenders and get notified in their specialty." data-ar="المورّدون يتصفحون المناقصات المفتوحة ويصلهم إشعار بتخصصهم.">Providers browse open tenders and get notified in their specialty.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-details.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-details.svg?v=20261229-1" alt="3 · Study details — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="3 · Study details" data-ar="٣ · دراسة التفاصيل">3 · Study details</b><span data-en="Budget, deadline, attachments and full description before bidding." data-ar="الميزانية والموعد والمرفقات والوصف الكامل قبل التقديم.">Budget, deadline, attachments and full description before bidding.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-submit-bid.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-submit-bid.svg?v=20261229-1" alt="4 · Submit a bid — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="4 · Submit a bid" data-ar="٤ · تقديم العرض">4 · Submit a bid</b><span data-en="Financial value, delivery days and a technical proposal." data-ar="القيمة المالية ومدة التنفيذ والعرض التقني.">Financial value, delivery days and a technical proposal.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-company.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-company.svg?v=20261229-1" alt="5 · Review & decide — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="5 · Review & decide" data-ar="٥ · المراجعة والقرار">5 · Review & decide</b><span data-en="The company compares pending bids and selects the winner." data-ar="الشركة تقارن العروض المعلّقة وتختار الفائز.">The company compares pending bids and selects the winner.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-my-bids.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-my-bids.svg?v=20261229-1" alt="6 · Result — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="6 · Result" data-ar="٦ · إعلان النتيجة">6 · Result</b><span data-en="Winner accepted, others rejected, tender closed and awarded." data-ar="الفائز مقبول والباقي مرفوض، والمناقصة تُغلق وتُسند.">Winner accepted, others rejected, tender closed and awarded.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-admin.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-admin.svg?v=20261229-1" alt="7 · Contract & delivery — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="7 · Contract & delivery" data-ar="٧ · التعاقد والتسليم">7 · Contract & delivery</b><span data-en="Admin approves the contract and tracks delivery to completion." data-ar="الإدارة تعتمد العقد وتتابع التسليم حتى الاكتمال.">Admin approves the contract and tracks delivery to completion.</span></figcaption></figure>
-          <figure class="lc-step"><a href="assets/images/tender-financial.svg?v=20261229-1" target="_blank" rel="noopener"><img src="assets/images/tender-financial.svg?v=20261229-1" alt="8 · Payment — BridgeHub app screenshot with demo data" loading="lazy" width="520" height="1125"></a><figcaption><b data-en="8 · Payment" data-ar="٨ · الدفع والتسوية">8 · Payment</b><span data-en="Transaction, platform commission, invoice, balance and withdrawal." data-ar="معاملة وعمولة منصة وفاتورة ورصيد وسحب.">Transaction, platform commission, invoice, balance and withdrawal.</span></figcaption></figure>
+          <a class="btn primary" href="bridgehub.html"><span data-en="Project Details" data-ar="تفاصيل المشروع">Project Details</span><span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="https://bridgehub2026.com" target="_blank" rel="noopener"><span data-en="Visit Live Platform" data-ar="زيارة المنصة الحية">Visit Live Platform</span><span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </article>
 
     <!-- ADIP -->
-    <article class="project flip" data-cat="laravel data">
+    <article class="project compact flip" data-cat="laravel data">
       <figure class="p-visual real-shot">
         <img src="assets/images/adip-dashboard.svg?v=20261228-3" alt="ADIP data governance dashboard with real demo data" loading="lazy" width="1100" height="764">
         <figcaption data-en="Real ADIP screenshots with demo data" data-ar="لقطات حقيقية من ADIP ببيانات تجريبية">Real ADIP screenshots with demo data</figcaption>
-        <div class="shot-strip">
-          <a href="assets/images/adip-dashboard.svg?v=20261228-3" target="_blank" rel="noopener"><img src="assets/images/adip-dashboard.svg?v=20261228-3" alt="ADIP dashboard screenshot" loading="lazy"><span data-en="Dashboard" data-ar="لوحة التحكم">Dashboard</span></a>
-          <a href="assets/images/adip-data-dictionary.svg?v=20261228-3" target="_blank" rel="noopener"><img src="assets/images/adip-data-dictionary.svg?v=20261228-3" alt="ADIP data dictionary screenshot" loading="lazy"><span data-en="Data dictionary" data-ar="قاموس البيانات">Data dictionary</span></a>
-          <a href="assets/images/adip-classifications.svg?v=20261228-3" target="_blank" rel="noopener"><img src="assets/images/adip-classifications.svg?v=20261228-3" alt="ADIP classifications screenshot" loading="lazy"><span data-en="Classifications" data-ar="التصنيفات">Classifications</span></a>
-        </div>
       </figure>
       <div>
         <div class="p-badges">
@@ -216,22 +181,10 @@
         </div>
         <h3>ADIP</h3>
         <p class="p-tagline" data-en="A data governance &amp; metadata platform" data-ar="منصة لحوكمة البيانات وإدارة الـMetadata">A data governance &amp; metadata platform</p>
-        <p class="p-desc" data-en="ADIP helps organizations know what data they actually have. Systems and databases are registered in a structured catalog, described with metadata, classified, and governed — so data becomes trustworthy and ready for analysis instead of scattered files nobody can trace." data-ar="تساعد ADIP المؤسسات على معرفة ما لديها من بيانات فعلًا. تُسجَّل الأنظمة وقواعد البيانات في كتالوج منظّم، وتُوصف بالـMetadata وتُصنَّف وتُحوكم — فتصبح البيانات موثوقة وجاهزة للتحليل بدل ملفات متناثرة لا يعرف أحد مصدرها.">ADIP helps organizations know what data they actually have. Systems and databases are registered in a structured catalog, described with metadata, classified, and governed — so data becomes trustworthy and ready for analysis instead of scattered files nobody can trace.</p>
-        <dl class="case">
-          <div><dt data-en="Problem" data-ar="المشكلة">Problem</dt><dd data-en="Organizations often cannot say what data they hold, where it lives, who owns it, or whether it can be trusted for analysis." data-ar="كثيرًا ما تعجز المؤسسات عن معرفة ما لديها من بيانات وأين توجد ومن يملكها وهل يمكن الوثوق بها للتحليل.">Organizations often cannot say what data they hold, where it lives, who owns it, or whether it can be trusted for analysis.</dd></div>
-          <div><dt data-en="What I built" data-ar="ما بنيته">What I built</dt><dd data-en="A governance platform alone: structured data catalog, metadata and classification, business glossary, RBAC permissions and versioned change tracking." data-ar="منصة حوكمة وحدي: كتالوج بيانات منظّم، وMetadata وتصنيف، ومسرد أعمال، وصلاحيات RBAC، ومتابعة تغييرات بإصدارات.">A governance platform alone: structured data catalog, metadata and classification, business glossary, RBAC permissions and versioned change tracking.</dd></div>
-          <div><dt data-en="Value" data-ar="القيمة">Value</dt><dd data-en="Data assets become documented and owned, so reporting and analysis start from known, governed sources." data-ar="تصبح أصول البيانات موثقة ولها مالك واضح، فتبدأ التقارير والتحليلات من مصادر معروفة ومحكومة.">Data assets become documented and owned, so reporting and analysis start from known, governed sources.</dd></div>
-        </dl>
-        <ul class="p-points">
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Data cataloguing</b> with structured registration of systems and databases." data-ar="<b>فهرسة البيانات</b> مع تسجيل منظّم للأنظمة وقواعد البيانات."><b>Data cataloguing</b> with structured registration of systems and databases.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Classification &amp; business glossary</b> unify definitions across the organization." data-ar="<b>التصنيف وقاموس الأعمال</b> يوحّدان التعريفات عبر المؤسسة."><b>Classification &amp; business glossary</b> unify definitions across the organization.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>RBAC permissions</b> and automated metadata extraction." data-ar="<b>صلاحيات RBAC</b> واستخراج مؤتمت للـMetadata."><b>RBAC permissions</b> and automated metadata extraction.</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span data-en="<b>Versioned tracking</b> of every change to a data asset." data-ar="<b>تتبّع مُصدَّر</b> لكل تغيير يطرأ على الأصول البياناتية."><b>Versioned tracking</b> of every change to a data asset.</span></li>
-        </ul>
+        <p class="p-desc" data-en="Organizations register their systems in a structured catalog, describe them with metadata, classify and govern them — so data becomes trustworthy and ready for analysis." data-ar="المؤسسات تسجّل أنظمتها في كتالوج منظّم، وتوصفها بالـMetadata وتصنّفها وتحوكمها — فتصبح البيانات موثوقة وجاهزة للتحليل.">Organizations register their systems in a structured catalog, describe them with metadata, classify and govern them — so data becomes trustworthy and ready for analysis.</p>
         <div class="tags"><span class="tag-accent">Laravel</span><span class="tag-accent">MySQL</span><span>REST API</span><span>Data Governance</span><span>Metadata</span><span>RBAC</span></div>
-        <div class="p-role">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg>
-          <span data-en="<b>My role:</b> sole developer — system design, data architecture and the full platform build." data-ar="<b>دوري:</b> المطوّر الوحيد — تصميم النظام وبنية البيانات وبناء المنصة بالكامل."><b>My role:</b> sole developer — system design, data architecture and the full platform build.</span>
+        <div class="p-links">
+          <a class="btn primary" href="adip.html"><span data-en="Project Details" data-ar="تفاصيل المشروع">Project Details</span><span aria-hidden="true">→</span></a>
         </div>
       </div>
     </article>
@@ -644,7 +597,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/js/main.js?v=20261228-3"></script>
+<script src="assets/js/main.js?v=20261229-2"></script>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
   <button class="lb-close" id="lbClose" aria-label="Close">×</button>
   <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>

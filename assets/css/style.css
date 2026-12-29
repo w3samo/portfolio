@@ -495,3 +495,12 @@ html[data-theme="dark"] img{filter:brightness(.96)}
 .lc-step figcaption b{display:block;color:var(--ink);font-size:.86rem;margin-bottom:2px}
 @media(max-width:900px){.lc-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.phone-row{gap:6px;padding:10px 10px 2px}.lc-grid{gap:12px}}
+
+/* compact project cards + detail pages */
+.project.compact{padding:32px;align-items:center}
+.project.compact .p-desc{margin-bottom:18px}
+.detail-main{padding:44px 0 10px}
+.back-link{display:inline-flex;gap:8px;align-items:center;color:var(--ink-2);text-decoration:none;font-weight:700;font-size:.92rem;margin-bottom:22px}
+.back-link:hover{color:var(--ink)}
+[dir="rtl"] .back-link span[aria-hidden]{transform:scaleX(-1)}
+@media(max-width:680px){.project.compact{padding:22px}.detail-main{padding:28px 0 4px}}

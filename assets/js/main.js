@@ -18,8 +18,8 @@
     document.documentElement.lang = isAr ? 'ar' : 'en';
     document.documentElement.dir = isAr ? 'rtl' : 'ltr';
     document.title = isAr
-      ? 'وسام عوكل — مطوّر Full-Stack · أنظمة بيانات'
-      : 'Wesam Oukal (وسام عوكل) — Full-Stack Developer · Data Systems';
+      ? (document.documentElement.getAttribute('data-title-ar') || 'وسام عوكل — مطوّر Full-Stack · أنظمة بيانات')
+      : (document.documentElement.getAttribute('data-title-en') || 'Wesam Oukal (وسام عوكل) — Full-Stack Developer · Data Systems');
     arBtn.setAttribute('aria-pressed', String(isAr));
     enBtn.setAttribute('aria-pressed', String(!isAr));
     var nodes = document.querySelectorAll('[data-ar]');
@@ -123,7 +123,8 @@
   });
 
   /* Copy email */
-  document.getElementById('copyEmail').addEventListener('click', function(){
+  var copyEmailBtn = document.getElementById('copyEmail');
+  if (copyEmailBtn) copyEmailBtn.addEventListener('click', function(){
     var text = 'obwesam02@gmail.com';
     function done(){ showToast(lang === 'ar' ? 'تم نسخ البريد الإلكتروني' : 'Email copied to clipboard'); }
     function fallback(){
@@ -140,7 +141,8 @@
   });
 
   /* Contact form -> mailto */
-  document.getElementById('contactForm').addEventListener('submit', function(e){
+  var contactForm = document.getElementById('contactForm');
+  if (contactForm) contactForm.addEventListener('submit', function(e){
     e.preventDefault();
     var name = document.getElementById('fName').value.trim();
     var email = document.getElementById('fEmail').value.trim();
@@ -195,7 +197,7 @@
   }
 
   document.getElementById('year').textContent = String(new Date().getFullYear());
-  setLang('en');
+  if (initialLang !== 'ar') setLang('en');
 
   /* Screenshot lightbox */
   var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
@@ -210,12 +212,12 @@
     a.addEventListener('click',function(e){e.preventDefault();lb.hidden=false;showShot(i);document.getElementById('lbClose').focus();});
   });
   function closeLb(){lb.hidden=true;}
-  document.getElementById('lbClose').addEventListener('click',closeLb);
-  document.getElementById('lbPrev').addEventListener('click',function(){showShot(lbIndex-1);});
-  document.getElementById('lbNext').addEventListener('click',function(){showShot(lbIndex+1);});
-  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  var lbClose=document.getElementById('lbClose'); if(lbClose) lbClose.addEventListener('click',closeLb);
+  var lbPrev=document.getElementById('lbPrev'); if(lbPrev) lbPrev.addEventListener('click',function(){showShot(lbIndex-1);});
+  var lbNext=document.getElementById('lbNext'); if(lbNext) lbNext.addEventListener('click',function(){showShot(lbIndex+1);});
+  if(lb) lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
   document.addEventListener('keydown',function(e){
-    if(lb.hidden)return;
+    if(!lb || lb.hidden)return;
     if(e.key==='Escape')closeLb();
     if(e.key==='ArrowLeft')showShot(lbIndex-1);
     if(e.key==='ArrowRight')showShot(lbIndex+1);
