@@ -544,3 +544,14 @@ html[data-theme="dark"] img{filter:brightness(.96)}
 @media(prefers-reduced-motion:reduce){.reviews-track{animation:none;flex-wrap:wrap;width:auto}}
 .reviews-track{gap:0}
 .reviews-track .review-card{margin-inline-end:20px}
+
+/* reviews: user-controlled scroll */
+.reviews-controls{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+.reviews-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.reviews-btn:hover{border-color:var(--tone,#475C38);color:var(--tone,#475C38)}
+.reviews-marquee{overflow-x:auto;overflow-y:hidden;cursor:grab;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reviews-marquee::-webkit-scrollbar{display:none}
+.reviews-marquee.dragging{cursor:grabbing;scroll-snap-type:none}
+.reviews-marquee:focus-visible{outline:2px solid var(--tone,#475C38);outline-offset:3px}
+.reviews-track{animation:none}
+.reviews-marquee:hover .reviews-track{animation:none}

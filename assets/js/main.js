@@ -223,3 +223,58 @@
     if(e.key==='ArrowRight')showShot(lbIndex+1);
   });
 })();
+
+/* Client reviews: auto-scroll with user control (drag, swipe, buttons) */
+(function () {
+  var box = document.getElementById('reviewsMarquee');
+  if (!box) return;
+  var track = box.querySelector('.reviews-track');
+  var paused = false, resumeTimer = null, dragging = false, startX = 0, startScroll = 0, moved = false;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function half() { return track.scrollWidth / 2; }
+  function wrap() {
+    var h = half();
+    if (box.scrollLeft >= h) box.scrollLeft -= h;
+    if (box.scrollLeft < 0) box.scrollLeft += h;
+  }
+  function pause(ms) {
+    paused = true;
+    clearTimeout(resumeTimer);
+    resumeTimer = setTimeout(function () { paused = false; }, ms || 4000);
+  }
+  if (!reduced) {
+    (function step() {
+      if (!paused && !dragging) { box.scrollLeft += 0.6; wrap(); }
+      requestAnimationFrame(step);
+    })();
+  }
+  box.addEventListener('pointerdown', function (e) {
+    dragging = true; moved = false; startX = e.clientX; startScroll = box.scrollLeft;
+    box.classList.add('dragging'); pause(6000);
+  });
+  window.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    var dx = e.clientX - startX;
+    if (Math.abs(dx) > 3) moved = true;
+    box.scrollLeft = startScroll - dx; wrap();
+  });
+  window.addEventListener('pointerup', function () {
+    dragging = false; box.classList.remove('dragging'); pause(4000);
+  });
+  box.addEventListener('wheel', function () { pause(4000); }, { passive: true });
+  box.addEventListener('touchstart', function () { pause(6000); }, { passive: true });
+  box.addEventListener('mouseenter', function () { paused = true; });
+  box.addEventListener('mouseleave', function () { pause(1500); });
+  box.addEventListener('click', function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+
+  function jump(dir) {
+    pause(6000);
+    box.scrollBy({ left: dir * 450, behavior: 'smooth' });
+    setTimeout(wrap, 650);
+  }
+  var prev = document.getElementById('reviewsPrev');
+  var next = document.getElementById('reviewsNext');
+  if (prev) prev.addEventListener('click', function () { jump(-1); });
+  if (next) next.addEventListener('click', function () { jump(1); });
+})();

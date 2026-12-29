@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <script>try{var t=localStorage.getItem('wesam-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark';}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/style.css?v=20261229-6" />
+<link rel="stylesheet" href="assets/css/style.css?v=20261229-7" />
 </head>
 <body>
 
@@ -206,7 +206,11 @@
       <h2 data-en="Rated 5.0 by every client on Mostaql" data-ar="تقييم 5.0 من كل عميل على مستقل">Rated 5.0 by every client on Mostaql</h2>
       <p class="sec-sub" data-en="Six reviews, all five stars — professionalism, communication, quality, expertise, on-time delivery and willingness to hire again. Quoted exactly as written by clients." data-ar="ستة تقييمات، كلها خمس نجوم — الاحترافية والتواصل والجودة والخبرة والتسليم بالموعد والتعامل مرة أخرى. منقولة حرفيًا كما كتبها العملاء.">Six reviews, all five stars — professionalism, communication, quality, expertise, on-time delivery and willingness to hire again. Quoted exactly as written by clients.</p>
     </div>
-    <div class="reviews-marquee">
+    <div class="reviews-controls">
+      <button type="button" class="reviews-btn" id="reviewsPrev" aria-label="Previous reviews">‹</button>
+      <button type="button" class="reviews-btn" id="reviewsNext" aria-label="Next reviews">›</button>
+    </div>
+    <div class="reviews-marquee" id="reviewsMarquee" tabindex="0" aria-label="Client reviews, scrollable">
       <div class="reviews-track">
       <figure class="review-card reveal">
         <span class="review-avatar" aria-hidden="true">ع</span>
@@ -627,7 +631,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/js/main.js?v=20261229-6"></script>
+<script src="assets/js/main.js?v=20261229-7"></script>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
   <button class="lb-close" id="lbClose" aria-label="Close">×</button>
   <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
