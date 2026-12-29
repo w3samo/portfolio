@@ -116,9 +116,9 @@
         if (show && cats.indexOf('concept') !== -1) anyConcept = true;
         if (show) card.classList.add('in');
       });
-      conceptIntro.style.display = anyConcept ? '' : 'none';
-      nextCard.hidden = f !== 'all';
-      if (f === 'all') nextCard.classList.add('in');
+      if (conceptIntro) conceptIntro.style.display = anyConcept ? '' : 'none';
+      if (nextCard) nextCard.hidden = f !== 'all';
+      if (f === 'all' && nextCard) nextCard.classList.add('in');
     });
   });
 
