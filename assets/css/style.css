@@ -555,3 +555,6 @@ html[data-theme="dark"] img{filter:brightness(.96)}
 .reviews-marquee:focus-visible{outline:2px solid var(--tone,#475C38);outline-offset:3px}
 .reviews-track{animation:none}
 .reviews-marquee:hover .reviews-track{animation:none}
+.review-card{position:relative;cursor:pointer}
+.review-link{position:absolute;inset:0;z-index:1;border-radius:12px}
+.review-link:focus-visible{outline:2px solid var(--tone,#475C38);outline-offset:3px}
