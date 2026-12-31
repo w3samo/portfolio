@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>كلمة عامك 2027 — اكتشف كلمة عامك</title>
+<meta name="description" content="5 أسئلة قصيرة وبطاقتك جاهزة للمشاركة. اكتشف كلمة عامك لعام 2027 وشاركها مع أصدقائك." />
+<link rel="canonical" href="https://w3samo.github.io/portfolio/word-2027/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_PS" />
+<meta property="og:site_name" content="كلمة عامك 2027" />
+<meta property="og:title" content="كلمة عامك 2027 — اكتشف كلمة عامك أنت أيضًا" />
+<meta property="og:description" content="5 أسئلة… وبطاقتك جاهزة للمشاركة. كل عام وأنتم بخير." />
+<meta property="og:url" content="https://w3samo.github.io/portfolio/word-2027/" />
+<meta property="og:image" content="https://w3samo.github.io/portfolio/word-2027/assets/og.png" />
+<meta property="og:image:secure_url" content="https://w3samo.github.io/portfolio/word-2027/assets/og.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="كلمة عامك 2027 — 5 أسئلة وبطاقتك جاهزة للمشاركة" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="كلمة عامك 2027 — اكتشف كلمة عامك أنت أيضًا" />
+<meta name="twitter:description" content="5 أسئلة… وبطاقتك جاهزة للمشاركة. كل عام وأنتم بخير." />
+<meta name="twitter:image" content="https://w3samo.github.io/portfolio/word-2027/assets/og.png" />
+<meta name="twitter:image:alt" content="كلمة عامك 2027 — 5 أسئلة وبطاقتك جاهزة للمشاركة" />
+<meta name="theme-color" content="#f6efe0" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316233a'/%3E%3Cpath d='M32 10l4.5 15.5L52 30l-15.5 4.5L32 50l-4.5-15.5L12 30l15.5-4.5z' fill='%23d9a441'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f6efe0; --surface:#fffaf0; --surface2:#efe4cd;
+    --ink:#1e2a38; --muted:#5c5340; --line:#ddd0b4;
+    --navy:#16233a; --olive:#556b2f; --olive-deep:#44512e;
+    --gold:#8a5a12; --gold-bright:#d9a441;
+    --btn:#16233a; --btn-ink:#f6efe0;
+    --shadow:0 10px 30px rgba(30,42,56,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101827; --surface:#182338; --surface2:#1f2d47;
+      --ink:#f3ead8; --muted:#c9bfa9; --line:#33435f;
+      --gold:#e0aa4e; --btn:#d9a441; --btn-ink:#16233a;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.7; min-height:100dvh;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  #confetti{position:fixed; inset:0; width:100%; height:100%; z-index:0; pointer-events:none}
+  .wrap{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:20px 18px 48px}
+  .topbar{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:6px 2px 18px}
+  .brand{font-weight:700; font-size:1rem; display:flex; align-items:center; gap:8px}
+  .brand .star{color:var(--gold); font-size:1.15rem; line-height:1}
+  .topbar a{color:var(--muted); text-decoration:none; font-size:.9rem; padding:10px 6px; min-height:40px; display:inline-flex; align-items:center}
+  .topbar a:hover{color:var(--ink); text-decoration:underline}
+  [hidden]{display:none !important}
+  .panel{background:var(--surface); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:30px 24px}
+  .greeting{color:var(--gold); font-weight:700; font-size:1.05rem; margin:0 0 4px; text-align:center}
+  h1{font-family:Amiri,"IBM Plex Sans Arabic",serif; font-size:clamp(2.4rem,9vw,3.4rem); line-height:1.25; margin:0; text-align:center; font-weight:700}
+  h1 .yr{color:var(--olive)}
+  @media (prefers-color-scheme: dark){ h1 .yr{color:#a8bf7e} }
+  .lead{text-align:center; color:var(--muted); margin:12px auto 20px; max-width:44ch}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:0 0 24px; padding:0; list-style:none}
+  .chips li{border:1px solid var(--line); background:var(--surface2); border-radius:999px; padding:4px 16px; font-weight:600; font-size:.95rem}
+  label.name-label{display:block; font-weight:600; margin-bottom:6px}
+  label.name-label .opt{color:var(--muted); font-weight:400; font-size:.9rem}
+  input[type="text"]{
+    width:100%; font:inherit; font-size:1.05rem; color:var(--ink);
+    background:var(--bg); border:1.5px solid var(--line); border-radius:14px;
+    padding:12px 16px; min-height:52px; margin-bottom:16px;
+  }
+  input[type="text"]:focus{outline:2px solid var(--gold); outline-offset:1px; border-color:var(--gold)}
+  button{font:inherit; cursor:pointer; min-height:48px}
+  .btn-primary{
+    display:flex; align-items:center; justify-content:center; gap:8px; width:100%;
+    background:var(--btn); color:var(--btn-ink); border:none; border-radius:16px;
+    font-size:1.15rem; font-weight:700; padding:14px 20px;
+  }
+  .btn-primary:active{transform:translateY(1px)}
+  .fineprint{text-align:center; color:var(--muted); font-size:.88rem; margin:14px 0 0}
+  /* Quiz */
+  .progress-row{display:flex; align-items:center; gap:12px; margin-bottom:8px}
+  .progress-track{flex:1; height:10px; background:var(--surface2); border:1px solid var(--line); border-radius:999px; overflow:hidden}
+  .progress-fill{height:100%; width:20%; background:var(--olive); border-radius:999px; transition:width .35s ease}
+  .progress-label{font-size:.9rem; color:var(--muted); font-weight:600; white-space:nowrap}
+  .q-title{font-size:clamp(1.35rem,5.5vw,1.7rem); font-weight:700; line-height:1.5; margin:18px 0 20px}
+  .options{display:grid; gap:12px}
+  .option{
+    text-align:right; background:var(--bg); color:var(--ink);
+    border:1.5px solid var(--line); border-radius:16px; padding:14px 18px;
+    font-size:1.05rem; font-weight:500; line-height:1.6; width:100%;
+  }
+  .option:hover{border-color:var(--olive)}
+  .option:focus-visible,.btn-primary:focus-visible,.share-btn:focus-visible,.tpl:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+  .option.selected{border-color:var(--olive); background:var(--surface2); font-weight:700}
+  .quiz-nav{margin-top:20px; display:flex; justify-content:flex-start}
+  .btn-ghost{background:none; border:1.5px solid var(--line); color:var(--ink); border-radius:14px; padding:10px 22px; font-weight:600}
+  .btn-ghost:disabled{opacity:.4; cursor:default}
+  /* Result */
+  .result-head{text-align:center; margin-bottom:18px}
+  .result-head h2{font-size:1.5rem; margin:0; line-height:1.4}
+  .result-head p{color:var(--muted); margin:4px 0 0}
+  .card{
+    border-radius:24px; padding:34px 26px 26px; text-align:center;
+    border:1px solid var(--line); box-shadow:var(--shadow);
+    aspect-ratio:4/5; display:flex; flex-direction:column; align-items:center;
+    overflow:hidden; position:relative;
+  }
+  .card::after{content:""; position:absolute; inset:12px; border:1.5px solid currentColor; opacity:.28; border-radius:18px; pointer-events:none}
+  .card .c-greet{font-weight:700; font-size:1rem; margin:0}
+  .card .c-name{margin:10px 0 0; font-size:1.05rem; font-weight:600; max-width:100%; overflow-wrap:anywhere}
+  .card .c-word{font-family:Amiri,serif; font-weight:700; font-size:clamp(3.4rem,17vw,5.2rem); line-height:1.3; margin:auto 0 0}
+  .card .c-rule{width:64px; height:4px; border-radius:2px; margin:6px 0 14px}
+  .card .c-msg{margin:0 auto; max-width:34ch; font-size:1.02rem; line-height:1.75}
+  .card .c-foot{margin-top:auto; padding-top:18px; font-size:.82rem; line-height:1.6}
+  .card .c-foot .url{direction:ltr; unicode-bidi:embed; font-size:.78rem; opacity:.85}
+  .card.tpl-paper{background:#f7f0e1; color:#1e2a38}
+  .card.tpl-paper .c-greet{color:#8a5a12}
+  .card.tpl-paper .c-rule{background:#c98f2a}
+  .card.tpl-navy{background:#16233a; color:#f3ead8; border-color:#16233a}
+  .card.tpl-navy .c-greet{color:#e0aa4e}
+  .card.tpl-navy .c-rule{background:#d9a441}
+  .card.tpl-olive{background:#44512e; color:#f5efe0; border-color:#44512e}
+  .card.tpl-olive .c-greet{color:#e8c476}
+  .card.tpl-olive .c-rule{background:#e3b34e}
+  .tpl-row{display:flex; gap:10px; justify-content:center; margin:18px 0 4px; flex-wrap:wrap}
+  .tpl{
+    display:flex; align-items:center; gap:8px; border:1.5px solid var(--line);
+    background:var(--surface); color:var(--ink); border-radius:999px; padding:8px 18px 8px 14px; font-weight:600;
+  }
+  .tpl .sw{width:20px; height:20px; border-radius:50%; border:1px solid rgba(0,0,0,.18); flex:none}
+  .tpl[aria-pressed="true"]{border-color:var(--gold); box-shadow:inset 0 0 0 1px var(--gold)}
+  .challenge{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:18px 20px; margin-top:18px}
+  .challenge h3{margin:0 0 4px; font-size:1.05rem; color:var(--olive)}
+  @media (prefers-color-scheme: dark){ .challenge h3{color:#a8bf7e} }
+  .challenge p{margin:0}
+  .disclaimer{text-align:center; color:var(--muted); font-size:.9rem; margin:16px 4px 0}
+  .share-main{margin-top:20px}
+  .share-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px}
+  .share-btn{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+    border-radius:14px; padding:12px 10px; font-weight:700; font-size:1rem; text-decoration:none; min-height:52px;
+  }
+  .share-btn svg{width:20px; height:20px; flex:none}
+  .dl-label{text-align:center; color:var(--muted); font-weight:600; margin:22px 0 10px; font-size:.95rem}
+  .again{display:block; margin:22px auto 0; background:none; border:none; color:var(--gold); font-weight:700; text-decoration:underline; padding:10px 16px}
+  footer{position:relative; z-index:1; text-align:center; color:var(--muted); font-size:.9rem; padding:8px 18px 30px}
+  footer a{color:var(--gold); font-weight:600; padding:8px 4px; display:inline-block; min-height:36px}
+  .sticky-share{
+    position:fixed; right:0; left:0; bottom:0; z-index:5; display:none;
+    padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:var(--bg); border-top:1px solid var(--line);
+  }
+  @media (max-width:640px){
+    .sticky-share.on{display:block}
+    .share-main{display:none}
+    .wrap.result-open{padding-bottom:110px}
+    .panel{padding:24px 18px}
+  }
+  .toast{
+    position:fixed; bottom:96px; right:50%; transform:translateX(50%) translateY(16px);
+    background:var(--navy); color:#f6efe0; border-radius:999px; padding:10px 22px;
+    font-weight:600; z-index:9; opacity:0; pointer-events:none; transition:opacity .25s,transform .25s;
+    max-width:92vw; text-align:center;
+  }
+  .toast.show{opacity:1; transform:translateX(50%) translateY(0)}
+  @media (prefers-reduced-motion: reduce){
+    .progress-fill,.toast{transition:none}
+    .btn-primary:active{transform:none}
+  }
+</style>
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<div class="wrap" id="wrap">
+  <div class="topbar">
+    <div class="brand"><span class="star" aria-hidden="true">✦</span> كلمة عامك 2027</div>
+    <a href="https://w3samo.github.io/portfolio/" target="_blank" rel="noopener">موقع وسام عوكل</a>
+  </div>
+
+  <!-- Start -->
+  <section id="screen-start" class="panel" aria-labelledby="start-title">
+    <p class="greeting">كل عام وأنتم بخير</p>
+    <h1 id="start-title">كلمة عامك <span class="yr">2027</span></h1>
+    <p class="lead">جاوب 5 أسئلة قصيرة، وبتطلع لك كلمة لعامك الجديد مع بطاقة حلوة جاهزة للمشاركة مع أهلك وأصحابك.</p>
+    <ul class="chips" aria-label="أمثلة على الكلمات">
+      <li>انطلاق</li><li>ازدهار</li><li>توازن</li><li>شجاعة</li>
+      <li>بناء</li><li>نور</li><li>سلام</li><li>وفرة</li>
+    </ul>
+    <label class="name-label" for="name-input">اسمك <span class="opt">(اختياري — بيظهر على البطاقة)</span></label>
+    <input type="text" id="name-input" maxlength="40" autocomplete="name" placeholder="مثال: وسام" />
+    <button type="button" class="btn-primary" id="start-btn">اكتشف كلمة عامك</button>
+    <p class="fineprint">5 أسئلة · أقل من دقيقة · بدون تسجيل وبدون حفظ أي بيانات</p>
+  </section>
+
+  <!-- Quiz -->
+  <section id="screen-quiz" class="panel" hidden aria-labelledby="q-title">
+    <div class="progress-row">
+      <div class="progress-track" role="progressbar" id="progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" aria-label="تقدم الأسئلة">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <span class="progress-label" id="progress-label">سؤال 1 من 5</span>
+    </div>
+    <h2 class="q-title" id="q-title" tabindex="-1"></h2>
+    <div class="options" id="options"></div>
+    <div class="quiz-nav">
+      <button type="button" class="btn-ghost" id="back-btn">→ رجوع</button>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section id="screen-result" hidden aria-labelledby="result-title">
+    <div class="result-head">
+      <h2 id="result-title" tabindex="-1">طلعت كلمتك!</h2>
+      <p>هيك بطاقتك جاهزة — غيّر لونها وشاركها</p>
+    </div>
+
+    <div class="card tpl-paper" id="card">
+      <p class="c-greet">كل عام وأنتم بخير</p>
+      <p class="c-name" id="card-name">كلمتي لعام 2027</p>
+      <p class="c-word" id="card-word">انطلاق</p>
+      <div class="c-rule" aria-hidden="true"></div>
+      <p class="c-msg" id="card-msg"></p>
+      <div class="c-foot">
+        <div class="url">w3samo.github.io/portfolio/word-2027</div>
+        <div>صُنعت بواسطة وسام عوكل</div>
+      </div>
+    </div>
+
+    <div class="tpl-row" role="group" aria-label="اختيار قالب البطاقة">
+      <button type="button" class="tpl" data-tpl="paper" aria-pressed="true"><span class="sw" style="background:#f7f0e1"></span>ورقي دافئ</button>
+      <button type="button" class="tpl" data-tpl="navy" aria-pressed="false"><span class="sw" style="background:#16233a"></span>كحلي ليلي</button>
+      <button type="button" class="tpl" data-tpl="olive" aria-pressed="false"><span class="sw" style="background:#556b2f"></span>زيتوني</button>
+    </div>
+
+    <div class="challenge">
+      <h3>تحدي أول 7 أيام</h3>
+      <p id="challenge-text"></p>
+    </div>
+    <p class="disclaimer">هاي لعبة تهنئة خفيفة لبداية السنة — مش تنبؤ ولا حظ، بس كلمة حلوة تبدأ فيها عامك.</p>
+
+    <button type="button" class="btn-primary share-main" id="share-main-btn">شارك بطاقتي الآن</button>
+
+    <div class="share-grid">
+      <a class="share-btn" id="share-wa" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#2e7d32" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+        واتساب
+      </a>
+      <a class="share-btn" id="share-fb" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#1877f2" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+        فيسبوك
+      </a>
+      <a class="share-btn" id="share-challenge" href="#" target="_blank" rel="noopener">تحدَّ صديقك</a>
+      <button type="button" class="share-btn" id="copy-btn">انسخ النص</button>
+    </div>
+
+    <p class="dl-label">نزّل بطاقتك صورة</p>
+    <div class="share-grid" style="margin-top:0">
+      <button type="button" class="share-btn" id="dl-story">ستوري PNG</button>
+      <button type="button" class="share-btn" id="dl-square">مربع PNG</button>
+    </div>
+
+    <button type="button" class="again" id="again-btn">جرّب مرة ثانية</button>
+  </section>
+</div>
+
+<footer>
+  صُنعت بواسطة <a href="https://w3samo.github.io/portfolio/" target="_blank" rel="noopener">وسام عوكل</a> · كل عام وأنتم بخير
+</footer>
+
+<div class="sticky-share" id="sticky-share">
+  <button type="button" class="btn-primary" id="share-sticky-btn">شارك بطاقتي الآن</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var GAME_URL = "https://w3samo.github.io/portfolio/word-2027/";
+  var SITE_URL = "https://w3samo.github.io/portfolio/";
+  var GAME_SHORT = "w3samo.github.io/portfolio/word-2027";
+
+  var WORDS = {
+    "انطلاق": { msg:"عام تبدأ فيه بخطوة واضحة، وتترك التردد وراك. أول خطوة صغيرة اليوم بتفتح باب كبير بكرة.",
+                challenge:"كل يوم لمدة 7 أيام: خطوة صغيرة وحدة نحو هدفك، حتى لو خمس دقايق بس." },
+    "ازدهار": { msg:"عام نموّ هادي وثابت، مثل شجرة بتكبر على مهلها. اهتم بجذورك، والثمر بييجي بوقته.",
+                challenge:"كل يوم لمدة 7 أيام: اسقِ «شجرة» وحدة بحياتك — مهارة، علاقة، أو مشروع — بفعل صغير." },
+    "توازن":  { msg:"عام ترتّب فيه أولوياتك وتمشي على مهلك بثبات. لا إفراط ولا تفريط، وقلبك مرتاح.",
+                challenge:"كل يوم لمدة 7 أيام: ساعة وحدة بلا تلفون، لعيلتك أو لنفسك أو لقهوتك على رواق." },
+    "شجاعة":  { msg:"عام تواجه فيه اللي كنت تأجّله، وتكتشف إنك أقوى مما كنت مفكّر. الخوف بيصغر لما تقرّب منه.",
+                challenge:"كل يوم لمدة 7 أيام: اعمل شي واحد صغير كنت متردد فيه — مكالمة، قرار، أو أول خطوة." },
+    "بناء":   { msg:"عام تحط فيه حجر فوق حجر وتبني أساس يضل. اللي بينبنى على مهل، بيضل واقف وقت العواصف.",
+                challenge:"كل يوم لمدة 7 أيام: أضف «حجرًا» واحدًا لمشروعك — صفحة، مهارة، أو ترتيب صغير بمكانك." },
+    "نور":    { msg:"عام وضوح وبصيرة، تشوف فيه طريقك أوضح وتكون نور للي حواليك بكلمة طيبة أو فكرة.",
+                challenge:"كل يوم لمدة 7 أيام: اكتب فكرة أو درس واحد تعلمته، وشاركه مع شخص بيستفيد منه." },
+    "سلام":   { msg:"عام هدوء وراحة بال، تصالح فيه مع نفسك ومع أيامك. السلام الداخلي أغلى هدية تهديها لحالك.",
+                challenge:"كل يوم لمدة 7 أيام: عشر دقايق هدوء بلا أخبار ولا تلفون — بس إنت ونَفَسك." },
+    "وفرة":   { msg:"عام خير وفرص تتفتح قدامك، بالرزق وبالناس الطيبة وبالأفكار. الوفرة بتبدأ من قلب ممتن.",
+                challenge:"كل يوم لمدة 7 أيام: اكتب 3 أشياء ممتن إلها، واعطِ شي صغير لحدا — وقت، كلمة، أو مساعدة." }
+  };
+
+  var QUESTIONS = [
+    { q:"أول ما تصحى أول يوم بالسنة، شو أول شي بيخطر ببالك؟", options:[
+      ["أبدأ فكرة أو مشروع كنت مأجّله","انطلاق"],
+      ["أطوّر شغلي وأزيد دخلي","ازدهار"],
+      ["أرتّب يومي وأهدّي بالي","توازن"],
+      ["أتعلّم شي جديد يفتحلي باب","نور"] ]},
+    { q:"لو معك يوم فاضي تمامًا، كيف بتقضّيه؟", options:[
+      ["أبني شي بإيدي أو أشتغل على مشروعي","بناء"],
+      ["مع الأهل والأصحاب، بلا عجلة","سلام"],
+      ["مغامرة وتجربة ما جرّبتها قبل","شجاعة"],
+      ["أخطط لفرص ومكاسب جديدة","وفرة"] ]},
+    { q:"شو أكتر شي حاسس إنه ناقصك هالفترة؟", options:[
+      ["جرأة آخد قرار صعب","شجاعة"],
+      ["وضوح بالطريق اللي ماشي فيه","نور"],
+      ["استقرار وأساس ثابت أبني عليه","بناء"],
+      ["راحة بال وهدوء من جوّا","سلام"] ]},
+    { q:"اختار الجملة اللي بتشبهك أكتر:", options:[
+      ["«بدي أبدأ من جديد وبقوة»","انطلاق"],
+      ["«النمو البطيء الثابت بيكفّي»","ازدهار"],
+      ["«خطوة خطوة، بنوصل»","توازن"],
+      ["«الفرص بتروح للي بيسعى إلها»","وفرة"] ]},
+    { q:"بنهاية 2027، شو الإنجاز اللي بيفرّحك أكتر؟", options:[
+      ["أطلقت شي جديد وبلّش يمشي","انطلاق"],
+      ["بنيت أساس ثابت لشغلي وحياتي","بناء"],
+      ["صرت أهدى ومتوازن أكتر","توازن"],
+      ["واجهت خوفي وكبرت عن قبل","شجاعة"] ]}
+  ];
+
+  var TEMPLATES = {
+    paper:{ bg:"#f7f0e1", ink:"#1e2a38", greet:"#8a5a12", rule:"#c98f2a", box:"rgba(85,107,47,.10)", border:"rgba(30,42,56,.35)", star:"#c98f2a" },
+    navy: { bg:"#16233a", ink:"#f3ead8", greet:"#e0aa4e", rule:"#d9a441", box:"rgba(243,234,216,.10)", border:"rgba(243,234,216,.4)", star:"#d9a441" },
+    olive:{ bg:"#44512e", ink:"#f5efe0", greet:"#e8c476", rule:"#e3b34e", box:"rgba(245,239,224,.12)", border:"rgba(245,239,224,.4)", star:"#e3b34e" }
+  };
+
+  var state = { name:"", answers:[], idx:0, word:"انطلاق", tpl:"paper" };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var screens = { start:$("screen-start"), quiz:$("screen-quiz"), result:$("screen-result") };
+
+  function show(name){
+    Object.keys(screens).forEach(function(k){ screens[k].hidden = (k !== name); });
+    var onResult = name === "result";
+    $("sticky-share").classList.toggle("on", onResult);
+    $("wrap").classList.toggle("result-open", onResult);
+    window.scrollTo(0,0);
+  }
+
+  var toastTimer = null;
+  function toast(text){
+    var t = $("toast"); t.textContent = text; t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2600);
+  }
+
+  /* ---------- Quiz ---------- */
+  function renderQuestion(){
+    var item = QUESTIONS[state.idx];
+    var pct = Math.round((state.idx + 1) / QUESTIONS.length * 100);
+    $("progress-fill").style.width = pct + "%";
+    $("progress-bar").setAttribute("aria-valuenow", pct);
+    $("progress-label").textContent = "سؤال " + (state.idx + 1) + " من " + QUESTIONS.length;
+    $("q-title").textContent = item.q;
+    $("back-btn").disabled = state.idx === 0;
+    var box = $("options"); box.innerHTML = "";
+    item.options.forEach(function(opt){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "option"; b.textContent = opt[0];
+      if (state.answers[state.idx] === opt[1]) b.classList.add("selected");
+      b.addEventListener("click", function(){
+        state.answers[state.idx] = opt[1];
+        if (state.idx < QUESTIONS.length - 1){ state.idx++; renderQuestion(); $("q-title").focus(); }
+        else finish();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function pickWord(){
+    var scores = {}, lastSeen = {};
+    state.answers.forEach(function(w, i){
+      scores[w] = (scores[w] || 0) + 1;
+      lastSeen[w] = i;
+    });
+    var best = null;
+    Object.keys(scores).forEach(function(w){
+      if (!best || scores[w] > scores[best] ||
+          (scores[w] === scores[best] && lastSeen[w] > lastSeen[best])) best = w;
+    });
+    return best || "انطلاق";
+  }
+
+  function shareText(){
+    return GAME_URL + "\n" +
+      "اكتشف كلمة عامك أنت أيضًا\n" +
+      "كلمتي لعام 2027 هي «" + state.word + "» — جاوب 5 أسئلة قصيرة وطلّع بطاقتك وشاركها.\n" +
+      "صُنعت بواسطة وسام عوكل: " + SITE_URL;
+  }
+  function challengeText(){
+    return GAME_URL + "\n" +
+      "بتتحداني؟ اكتشف كلمة عامك أنت أيضًا\n" +
+      "كلمتي لعام 2027 طلعت «" + state.word + "» — جرّب 5 أسئلة قصيرة وورجيني شو بتطلع كلمتك.\n" +
+      "صُنعت بواسطة وسام عوكل: " + SITE_URL;
+  }
+
+  function refreshShareLinks(){
+    $("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(shareText());
+    $("share-fb").href = "https://www.facebook.com/sharer/sharer.php?u=" +
+      encodeURIComponent(GAME_URL) + "&quote=" + encodeURIComponent(shareText());
+    $("share-challenge").href = "https://wa.me/?text=" + encodeURIComponent(challengeText());
+  }
+
+  function finish(){
+    state.word = pickWord();
+    var data = WORDS[state.word];
+    $("card-name").textContent = state.name ? ("كلمة عام " + state.name + " 2027") : "كلمتي لعام 2027";
+    $("card-word").textContent = state.word;
+    $("card-msg").textContent = data.msg;
+    $("challenge-text").textContent = data.challenge;
+    refreshShareLinks();
+    show("result");
+    $("result-title").focus();
+    confetti();
+  }
+
+  $("start-btn").addEventListener("click", function(){
+    state.name = $("name-input").value.trim().slice(0, 40);
+    state.answers = []; state.idx = 0;
+    show("quiz"); renderQuestion(); $("q-title").focus();
+  });
+  $("name-input").addEventListener("keydown", function(e){
+    if (e.key === "Enter"){ e.preventDefault(); $("start-btn").click(); }
+  });
+  $("back-btn").addEventListener("click", function(){
+    if (state.idx > 0){ state.idx--; renderQuestion(); $("q-title").focus(); }
+  });
+  $("again-btn").addEventListener("click", function(){
+    state.answers = []; state.idx = 0;
+    show("start");
+  });
+
+  document.querySelectorAll(".tpl").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      state.tpl = btn.getAttribute("data-tpl");
+      $("card").className = "card tpl-" + state.tpl;
+      document.querySelectorAll(".tpl").forEach(function(b){
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+    });
+  });
+
+  /* ---------- Copy / share ---------- */
+  function copyText(text){
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch(e){}
+      document.body.removeChild(ta);
+      return ok;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ return true; },
+        function(){ return fallback(); });
+    }
+    return Promise.resolve(fallback());
+  }
+
+  $("copy-btn").addEventListener("click", function(){
+    copyText(shareText()).then(function(ok){
+      toast(ok ? "اننسخ النص — الصقه وين ما بدك" : "ما زبط النسخ، جرّب زر واتساب");
+    });
+  });
+
+  function shareCard(){
+    var text = shareText();
+    makeCardBlob(1080, 1080).then(function(blob){
+      var file = null;
+      try { file = new File([blob], "word-2027.png", { type:"image/png" }); } catch(e){}
+      if (file && navigator.canShare && navigator.canShare({ files:[file] })){
+        return navigator.share({ files:[file], text:text, title:"كلمة عامك 2027" });
+      }
+      if (navigator.share){
+        return navigator.share({ title:"كلمة عامك 2027", text:text, url:GAME_URL });
+      }
+      return copyText(text).then(function(ok){
+        toast(ok ? "اننسخ نص المشاركة — الصقه وين ما بدك" : "جرّب زر واتساب للمشاركة");
+      });
+    }).catch(function(err){
+      if (err && err.name === "AbortError") return;
+      copyText(text).then(function(){ toast("اننسخ نص المشاركة — الصقه وين ما بدك"); });
+    });
+  }
+  $("share-main-btn").addEventListener("click", shareCard);
+  $("share-sticky-btn").addEventListener("click", shareCard);
+
+  /* ---------- Canvas card ---------- */
+  function waitFonts(){
+    var loads = [];
+    try {
+      loads.push(document.fonts.load('700 100px "Amiri"'));
+      loads.push(document.fonts.load('600 40px "IBM Plex Sans Arabic"'));
+      loads.push(document.fonts.load('400 40px "IBM Plex Sans Arabic"'));
+    } catch(e){}
+    var timeout = new Promise(function(res){ setTimeout(res, 1200); });
+    return Promise.race([Promise.all(loads).catch(function(){}), timeout]);
+  }
+
+  function fitText(ctx, text, weight, family, baseSize, maxWidth, minSize){
+    var size = baseSize;
+    ctx.font = weight + " " + size + "px " + family;
+    while (ctx.measureText(text).width > maxWidth && size > minSize){
+      size -= 2;
+      ctx.font = weight + " " + size + "px " + family;
+    }
+    var out = text;
+    while (ctx.measureText(out).width > maxWidth && out.length > 1){
+      out = out.slice(0, -2) + "…";
+    }
+    return { text:out, size:size };
+  }
+
+  function wrapText(ctx, text, maxWidth){
+    var words = text.split(/\s+/), lines = [], line = "";
+    words.forEach(function(w){
+      var test = line ? line + " " + w : w;
+      if (ctx.measureText(test).width > maxWidth && line){ lines.push(line); line = w; }
+      else line = test;
+    });
+    if (line) lines.push(line);
+    return lines;
+  }
+
+  function star(ctx, cx, cy, r, color){
+    ctx.save(); ctx.fillStyle = color; ctx.beginPath();
+    for (var i = 0; i < 8; i++){
+      var ang = Math.PI / 4 * i - Math.PI / 2;
+      var rad = i % 2 === 0 ? r : r * 0.32;
+      var x = cx + Math.cos(ang) * rad, y = cy + Math.sin(ang) * rad;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+
+  function roundRect(ctx, x, y, w, h, r){
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  var SANS = '"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif';
+  var SERIF = '"Amiri","IBM Plex Sans Arabic",serif';
+
+  function drawCard(canvas, w, h){
+    var t = TEMPLATES[state.tpl];
+    var data = WORDS[state.word];
+    canvas.width = w; canvas.height = h;
+    var ctx = canvas.getContext("2d");
+    var story = h > w;
+    var cx = w / 2, pad = w * 0.09, maxW = w - pad * 2;
+
+    ctx.fillStyle = t.bg; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = t.border; ctx.lineWidth = 3;
+    roundRect(ctx, 36, 36, w - 72, h - 72, 44); ctx.stroke();
+
+    star(ctx, 110, 120, 26, t.star);
+    star(ctx, w - 110, 120, 26, t.star);
+    star(ctx, 110, h - 120, 20, t.star);
+    star(ctx, w - 110, h - 120, 20, t.star);
+
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    try { ctx.direction = "rtl"; } catch(e){}
+
+    var y = story ? h * 0.115 : h * 0.13;
+    ctx.fillStyle = t.greet;
+    ctx.font = "700 " + Math.round(w * 0.042) + "px " + SANS;
+    ctx.fillText("كل عام وأنتم بخير", cx, y);
+
+    var nameLine = state.name ? ("كلمة عام " + state.name + " 2027") : "كلمتي لعام 2027";
+    var fitted = fitText(ctx, nameLine, "600", SANS, Math.round(w * 0.048), maxW, 26);
+    ctx.fillStyle = t.ink;
+    ctx.font = "600 " + fitted.size + "px " + SANS;
+    y += story ? h * 0.055 : h * 0.075;
+    ctx.fillText(fitted.text, cx, y);
+
+    var wordFit = fitText(ctx, state.word, "700", SERIF, Math.round(w * 0.24), maxW, 80);
+    ctx.font = "700 " + wordFit.size + "px " + SERIF;
+    y = story ? h * 0.335 : h * 0.40;
+    ctx.fillText(wordFit.text, cx, y);
+
+    ctx.fillStyle = t.rule;
+    var ruleY = y + wordFit.size * 0.62;
+    roundRect(ctx, cx - 55, ruleY, 110, 8, 4); ctx.fill();
+
+    ctx.fillStyle = t.ink;
+    var msgSize = Math.round(w * 0.040);
+    ctx.font = "500 " + msgSize + "px " + SANS;
+    var msgLines = wrapText(ctx, data.msg, maxW * 0.92);
+    var ly = ruleY + (story ? 95 : 80);
+    msgLines.forEach(function(line){
+      ctx.fillText(line, cx, ly);
+      ly += msgSize * 1.65;
+    });
+
+    /* Challenge box */
+    var chSize = Math.round(w * 0.036);
+    ctx.font = "400 " + chSize + "px " + SANS;
+    var chLines = wrapText(ctx, data.challenge, maxW * 0.84);
+    var boxH = 64 + chLines.length * chSize * 1.6 + 34;
+    var boxY = story ? h * 0.665 : ly + 26;
+    if (boxY + boxH > h - 190) boxY = h - 190 - boxH;
+    ctx.fillStyle = t.box;
+    roundRect(ctx, pad, boxY, maxW, boxH, 28); ctx.fill();
+    ctx.fillStyle = t.greet;
+    ctx.font = "700 " + Math.round(w * 0.038) + "px " + SANS;
+    ctx.fillText("تحدي أول 7 أيام", cx, boxY + 46);
+    ctx.fillStyle = t.ink;
+    ctx.font = "400 " + chSize + "px " + SANS;
+    var cy = boxY + 46 + chSize * 1.55;
+    chLines.forEach(function(line){
+      ctx.fillText(line, cx, cy);
+      cy += chSize * 1.6;
+    });
+
+    /* Footer: game link first, signature after */
+    try { ctx.direction = "ltr"; } catch(e){}
+    ctx.fillStyle = t.ink;
+    ctx.font = "600 " + Math.round(w * 0.030) + "px " + SANS;
+    ctx.fillText(GAME_SHORT, cx, h - (story ? 150 : 128));
+    try { ctx.direction = "rtl"; } catch(e){}
+    ctx.font = "400 " + Math.round(w * 0.032) + "px " + SANS;
+    ctx.fillText("صُنعت بواسطة وسام عوكل", cx, h - (story ? 102 : 84));
+    return canvas;
+  }
+
+  function makeCardBlob(w, h){
+    return waitFonts().then(function(){
+      var canvas = document.createElement("canvas");
+      drawCard(canvas, w, h);
+      return new Promise(function(res, rej){
+        if (canvas.toBlob){
+          canvas.toBlob(function(b){ b ? res(b) : rej(new Error("blob")); }, "image/png");
+        } else {
+          rej(new Error("toBlob unsupported"));
+        }
+      });
+    });
+  }
+
+  function download(w, h, filename){
+    makeCardBlob(w, h).then(function(blob){
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+      toast("نزّلت بطاقتك — شاركها وين ما بدك");
+    }).catch(function(){
+      toast("ما زبط التنزيل على هالمتصفح، جرّب زر المشاركة");
+    });
+  }
+  $("dl-story").addEventListener("click", function(){ download(1080, 1920, "word-2027-story.png"); });
+  $("dl-square").addEventListener("click", function(){ download(1080, 1080, "word-2027-square.png"); });
+
+  /* ---------- Confetti (behind content) ---------- */
+  function confetti(){
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var canvas = $("confetti"), ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+    var colors = ["#c98f2a", "#556b2f", "#16233a", "#d9a441"];
+    var pieces = [];
+    for (var i = 0; i < 70; i++){
+      pieces.push({
+        x: Math.random() * canvas.width,
+        y: -30 - Math.random() * canvas.height * 0.5,
+        w: 6 + Math.random() * 7, h: 8 + Math.random() * 8,
+        vy: 1.6 + Math.random() * 2.2, vx: -0.7 + Math.random() * 1.4,
+        rot: Math.random() * Math.PI, vr: -0.06 + Math.random() * 0.12,
+        color: colors[i % colors.length]
+      });
+    }
+    var start = null;
+    function frame(ts){
+      if (!start) start = ts;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      pieces.forEach(function(p){
+        p.y += p.vy; p.x += p.vx; p.rot += p.vr;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+        ctx.globalAlpha = 0.75; ctx.fillStyle = p.color;
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        ctx.restore();
+      });
+      if (ts - start < 3600) requestAnimationFrame(frame);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* Small public API (also used for local testing) */
+  window.Word2027 = {
+    makeCardBlob: makeCardBlob,
+    shareText: shareText,
+    challengeText: challengeText,
+    setState: function(name, word, tpl){
+      if (name !== undefined) state.name = name;
+      if (word && WORDS[word]) state.word = word;
+      if (tpl && TEMPLATES[tpl]) state.tpl = tpl;
+    }
+  };
+})();
+</script>
+</body>
+</html>
